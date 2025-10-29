@@ -1,0 +1,14 @@
+{
+    "name": "sistema-afiliacion/backend",
+    "description": "Sistema de Afiliación a Grupos - Backend",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "phpoffice/phpspreadsheet": "^1.29"
+    },
+    "autoload": {
+        "psr-4": {
+            "SistemaAfiliacion\\": "src/"
+        }
+    }
+}
